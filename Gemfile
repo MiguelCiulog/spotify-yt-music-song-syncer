@@ -48,7 +48,7 @@ end
 
 # Background Jobs
 gem "sidekiq", "~> 7.1"
-gem "sidekiq-scheduler", "~> 5.0"
+gem "sidekiq-scheduler", "~> 6.0"
 
 # API Integration
 gem "rspotify", "~> 2.12"
