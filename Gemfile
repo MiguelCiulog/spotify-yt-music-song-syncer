@@ -70,7 +70,7 @@ group :development, :test do
 end
 
 group :test do
-  gem "webmock", "~> 3.19"
+  gem "webmock", "~> 3.26"
   gem "vcr", "~> 6.2"
   gem "shoulda-matchers", "~> 5.3"
   gem "database_cleaner-active_record", "~> 2.1"
